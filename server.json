@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nonozone/vibegamebox-mcp",
+  "title": "VibeGameBox MCP",
+  "description": "Zero-auth remote MCP to host, playtest, and publish HTML5, WebGL, Godot & Three.js games free.",
+  "websiteUrl": "https://vibegamebox.com/mcp/",
+  "repository": {
+    "url": "https://github.com/nonozone/vibegamebox-mcp",
+    "source": "github",
+    "id": "1500191037"
+  },
+  "version": "2.8.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vibegamebox.com/mcp/"
+    }
+  ]
+}
