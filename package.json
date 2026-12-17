@@ -1,0 +1,20 @@
+{
+  "name": "vibegamebox-mcp",
+  "version": "2.8.0",
+  "description": "Zero-auth Remote Streamable HTTP MCP server for indie & AI game developers to host, playtest, and publish HTML5, Unity WebGL, Godot, Cocos, and Three.js games free on VibeGameBox.",
+  "homepage": "https://vibegamebox.com/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nonozone/vibegamebox-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "game-development",
+    "html5",
+    "webgl",
+    "indie-games"
+  ],
+  "license": "MIT"
+}
